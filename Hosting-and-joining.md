@@ -1,4 +1,5 @@
-![](https://camo.githubusercontent.com/1aee50d614ffef8533408100483ef69894e985b5/68747470733a2f2f692e696d6775722e636f6d2f696665714b656f2e706e67)
+![](https://camo.githubusercontent.com/1aee50d614ffef8533408100483ef69894e985b5/68747470733a2f2f692e696d6775722e636f6d2f696665714b656f2e706e67)                                                                                                    
+    There are three connection types available:
 
 # LAN
 Lets you host the game on your local network (usually your home).
