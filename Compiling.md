@@ -1,2 +1,3 @@
 * Clone the repo into RimWorld's Mods folder (otherwise reference paths will need fixing)
-* The code references a special publicized game assembly. You can use this to get it: https://gist.github.com/Zetrith/d86b1d84e993c8117983c09f1a5dcdcd (depends on [dnlib](https://github.com/0xd4d/dnlib))
+* Run the Multiplayer.csproj file found in the source folder with an IDE and you can just press start to compile it.
+* Now you can just move the About, Assemblies, Defs and Languages folders out into another folder in he mods folder.
