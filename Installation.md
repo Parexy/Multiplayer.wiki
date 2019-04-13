@@ -1,5 +1,5 @@
-* Download the latest Multiplayer.zip file from here: https://github.com/Zetrith/Multiplayer/releases
-* Unpack the downloaded file into the Mods folder in RimWorld's installation folder
+* Download the latest Multiplayer.zip file from here: https://github.com/Parexy/Multiplayer/releases
+* Unpack the downloaded file into the Mods folder in RimWorld's installation folder 
 * The mod's folder should be Mods/Multiplayer/ (make sure it's not: Mods/Multiplayer/Multiplayer/)
 * In the ingame mod list, enable and order the mod right below Core (Core->Multiplayer->other mods)
                                                                                                                            
