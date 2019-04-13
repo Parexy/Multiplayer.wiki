@@ -10,6 +10,6 @@ Checking game's file integrity on Steam can also help with desyncs.
 
 You might need to host the file on some other site (Dropbox, Mediafire) as Discord's filesize limit is 8MB.
 
-Please also describe what you were doing (clicking, seeing) just prior to getting the desync. Any bit of information more than just "i got desynced plz fix" helps.
+Please also describe what you were doing (clicking, seeing) just prior to getting the desync. Any bit of information more than just "i got desynced plz fix" helps. Please include things like, what OS is being used, connection type, mods used, and anything else you think will help.
 
 Only the latest 10 desync files are kept, so you don't need to clear the folder.
