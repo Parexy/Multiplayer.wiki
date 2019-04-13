@@ -30,6 +30,7 @@
 
 **Can I play singleplayer with the mod enabled?**                                                              
       Singleplayer games should be unaffected.
+      Disabled features will remain disabled in this case. But only if you host.
 
 **Which RimWorld version should I be using?**                                                                           
       The same one as the host. The latest version is always recommended though.
