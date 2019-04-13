@@ -22,3 +22,5 @@ Modded desyncs are usually caused by mods adding new GUI elements (although that
 [Steam collection of compatible mods](https://steamcommunity.com/sharedfiles/filedetails/?id=1618452047) (with config files for easier setup)
 
 [A mod by NotFood with compatibility patches for some popular mods](https://steamcommunity.com/sharedfiles/filedetails/?id=1629973374)
+
+[Some documentation on multiplayer button and ui compatibility by Dunkhan] (https://github.com/Dunkhan/Multiplayer/wiki/Guide-to-making-UI-buttons-compatible)
