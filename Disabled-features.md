@@ -9,5 +9,7 @@ Calling other factions is currently disabled as it's a seldom used feature and s
 Trading with orbital ships works.
 
 **Faction and settlement naming**
+This is being worked on and will be re-enabled soon.
 
 **Ransom demand event**
+This is being worked on and will be re-enabled soon.
