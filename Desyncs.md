@@ -13,3 +13,5 @@ You might need to host the file on some other site (Dropbox, Mediafire) as Disco
 Please also describe what you were doing (clicking, seeing) just prior to getting the desync. Any bit of information more than just "i got desynced plz fix" helps. Please include things like, what OS is being used, connection type, mods used, and anything else you think will help.
 
 Only the latest 10 desync files are kept, so you don't need to clear the folder.
+
+!!TO DO - ADD STEP BY STEP INSTRUCTIONS FOR READING DESYNCLOGS!!
