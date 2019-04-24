@@ -9,7 +9,7 @@
                                                                                                                           
   ![](https://camo.githubusercontent.com/3dea037fef3ac1f04a8d8dabc4c7ad75b6f7fbbc/68747470733a2f2f692e696d6775722e636f6d2f564e4f3554796f2e706e67)
                                                                                                                          
-If the button still doesn't appear make absolutely sure you've downloaded the mod from !!PLACE HOLDER!!
+If the button still doesn't appear make absolutely sure you've downloaded the mod from https://github.com/Zetrith/Multiplayer/releases
 
 You can safely delete the Multiplayer folder if you are updating the mod.
 
