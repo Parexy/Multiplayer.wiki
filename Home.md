@@ -6,6 +6,6 @@ Downloads:
 
 Github: https://github.com/Parexy/Multiplayer/releases
 
-Steam: !!NOT YET AVAILABLE!!
+Steam: Coming soon
 
 ***
