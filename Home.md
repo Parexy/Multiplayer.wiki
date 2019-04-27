@@ -2,7 +2,7 @@ Welcome to the Multiplayer wiki!
 
 Discord: https://discord.gg/S4bxXpv
 
-Download
+Downloads:
 ***
 Github: https://github.com/Parexy/Multiplayer/releases
 
