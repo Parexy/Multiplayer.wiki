@@ -57,7 +57,7 @@ to your other files.
         ...
         
         [HarmonyPatch(typeof(RimWorldWindowClass), nameof(DoWindowContents))]
-        static class Dialog_ManageOutfits_DoWindowContents_Patch
+        static class RimWorldWindowClass_DoWindowContents_Patch
         {
             // Draw a 16x16 square with your texture and make it clickable in RimWorldWindowClass
             static void Postfix(Rect inRect)
