@@ -1,7 +1,7 @@
 # Modding API 
 
 ## Examples
-You can check other examples from the [Multiplayer Compatibility Project](https://github.com/notfood/RimWorld-Multiplayer-Compatibility/).
+You can check other examples from the [Multiplayer Compatibility Project](https://github.com/notfood/RimWorld-Multiplayer-Compatibility/tree/master/Source/Mods).
 
 ## A small example
 
