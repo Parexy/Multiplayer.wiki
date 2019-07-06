@@ -327,7 +327,7 @@ It's recommended to use <a href="#syncmethodattribute">SyncMethodAttribute</a> i
 
 A new registered <a href="#isyncmethod">ISyncMethod</a>
 
-### RegisterSyncWorker\`\`1(syncWorkerDelegate, targetType, isImplicit, shouldConstruct)
+### RegisterSyncWorker<T>(syncWorkerDelegate, targetType, isImplicit, shouldConstruct)
 
 Registers the SyncWorker based on SyncWorkerDelegate.
 
@@ -443,7 +443,6 @@ An example showing how to mark a field for syncing.
 
 ```cs
 
-            [SyncField]
             public class MyClass
             {
                 [SyncField]
@@ -662,7 +661,7 @@ Reads or writes an object referenced by obj.
 | ---- | ----------- |
 | obj | *System.UInt64@*<br>object to bind |
 
-### Bind\`\`1(obj)
+### Bind<T>(obj)
 
 Reads or writes an object referenced by obj
 
@@ -678,7 +677,7 @@ Can read/write types using user defined syncers, <a href="#isynchronizable">ISyn
 | ---- | ----------- |
 | obj | *\`\`0@*<br>object to bind |
 
-### BindType\`\`1(type)
+### BindType<T>(type)
 
 Reads or writes a <a href="#system.type">System.Type</a> referenced by type.
 
@@ -694,7 +693,7 @@ Reads or writes a <a href="#system.type">System.Type</a> referenced by type.
 
  if is currently writing.
 
-### Read\`\`1
+### Read<T>
 
 Read the specified Type from the memory stream, only active during reading.
 
@@ -706,7 +705,7 @@ The requested Type object. Null if writing.
 
 - T - The Type to read.
 
-### Write\`\`1(obj)
+### Write<T>(obj)
 
 Write the specified obj, only active during writing.
 
