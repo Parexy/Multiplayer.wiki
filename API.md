@@ -136,6 +136,47 @@ See the <a href="#examples">Examples</a> for dark magic. But if it's your
 own code, just move the Action delegate to a method anywhere and tag it with
 [SyncMethod]. 
 
+
+##### SyncWorkers
+
+Sometimes, when you use [SyncMethod], you will encounter...
+`Error writing type: MyType, ... Multiplayer.Client.SerializationException: No writer for type MyType`
+
+MPAPI needs to know how to reference your type to send it to the other clients. Basically if you have...
+
+```cs
+    [SyncMethod]
+    static MyReturnType MyMethod(MyArgumentType arg1, MyArgumentType2 arg2, int arg3, float arg4) { ... }
+```
+
+You need to teach MPApi to handle your types, so they can send them over the wire to the other players. For our example, we will need to write a SyncWorker for MyReturnType, MyArgumentType and MyArgumentType2, most of RimWorld types are already handled so don't be afraid to use them.
+
+Assuming MyReturnType is made of aString, anInt and aFloat, here is how you write a SyncWorker for it:
+```cs
+    [SyncWorker(shouldConstruct = true)]
+    static void SyncMyReturnType(SyncWorker sync, ref MyReturnType type) {
+        sync.Bind(type.aString);
+        sync.Bind(type.anInt);
+        sync.Bind(type.aFloat);
+    }
+```
+
+Bind does the writing and reading for you, shouldConstruct makes it so type is constructed before being passed to the SyncWorker (not needed for structs). But if you need more complex situations, you can use Write and Read.
+
+Assuming MyArgumentType requires an argument Pawn to construct, you'd write it this way:
+```cs
+    [SyncWorker]
+    static void SyncMyArgumentType(SyncWorker sync, ref MyArgumentType type) {
+        if (sync.isWriting) {
+            sync.Write(type.Pawn);
+        } else {
+            Pawn pawn = sync.Read<Pawn>();
+            
+            type = new MyArgumentType(pawn);
+        }
+    }
+```
+
 ---
 
 # Structure
